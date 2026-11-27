@@ -102,3 +102,6 @@ typings/
 .vscode/
 *.swp
 *.swo
+
+# Local render/QA artefacts
+tmp/

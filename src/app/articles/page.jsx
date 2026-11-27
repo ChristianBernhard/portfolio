@@ -21,10 +21,10 @@ function ChevronRightIcon(props) {
 
 // Map article slugs to their thumbnails
 const articleThumbnails = {
-  'context-engineering': '/context_engineering.png',
-  'rag-embedding-finetuning': '/boost_rag.png',
-  'llama-from-scratch': '/llama2_scratch.png',
-  'linkedin-ai-video': '/memory_requirements_llms.png',
+  'context-engineering': '/context-engineering.png',
+  'rag-embedding-finetuning': '/rag-embedding-finetuning.png',
+  'llama-from-scratch': '/llama2-from-scratch.png',
+  'linkedin-ai-video': '/memory-requirements-llms.png',
 }
 
 function languageLabel(language) {
@@ -33,8 +33,9 @@ function languageLabel(language) {
 }
 
 function TechnicalArticleCard({ article }) {
-  const thumbnailSrc = articleThumbnails[article.slug] || '/thumbnail.png'
-  
+  const thumbnailSrc =
+    articleThumbnails[article.slug] || '/article-placeholder.png'
+
   return (
     <Link
       href={`/articles/${article.slug}`}
@@ -55,9 +56,7 @@ function TechnicalArticleCard({ article }) {
         <div>
           {/* Date and Language */}
           <div className="mb-3 flex items-center justify-between gap-3 text-xs text-zinc-500 dark:text-zinc-400">
-            <time dateTime={article.date}>
-              {formatDate(article.date)}
-            </time>
+            <time dateTime={article.date}>{formatDate(article.date)}</time>
             <span className="shrink-0 rounded border border-zinc-200 px-2 py-0.5 font-medium text-zinc-600 dark:border-zinc-600 dark:text-zinc-400">
               {languageLabel(article.language)}
             </span>
@@ -69,7 +68,7 @@ function TechnicalArticleCard({ article }) {
           </h3>
 
           {/* Description */}
-          <p className="mt-2 text-sm text-zinc-600 line-clamp-2 dark:text-zinc-400">
+          <p className="mt-2 line-clamp-2 text-sm text-zinc-600 dark:text-zinc-400">
             {article.description}
           </p>
         </div>
@@ -123,7 +122,8 @@ export default async function ArticlesIndex() {
           Media & Articles
         </h1>
         <p className="mt-6 text-base leading-relaxed text-stone-600 dark:text-stone-400">
-          Media mentions and press coverage appear first, followed by technical articles on machine learning, LLMs, and software engineering.
+          Media mentions and press coverage appear first, followed by technical
+          articles on machine learning, LLMs, and software engineering.
         </p>
       </header>
 
@@ -156,6 +156,33 @@ export default async function ArticlesIndex() {
             ))}
           </div>
         </div>
+
+        <aside className="mt-20 border-t border-stone-200/90 pt-10 dark:border-zinc-700/60">
+          <div className="grid gap-5 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end sm:gap-12">
+            <div className="max-w-2xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-zinc-500 dark:text-zinc-500">
+                Newsletter archive · 2025–2026
+              </p>
+              <h2 className="mt-2 font-display text-2xl font-medium tracking-tight text-stone-900 dark:text-stone-100">
+                A weekly view of the AI landscape.
+              </h2>
+              <p className="mt-3 text-sm leading-6 text-zinc-600 dark:text-zinc-400">
+                From 2025 to 2026, I published a German-language newsletter that
+                distilled the week&apos;s most relevant AI developments for a
+                broader audience. The complete archive remains available on
+                Steady.
+              </p>
+            </div>
+            <Link
+              href="https://steady.page/de/ainleuchtend/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-fit border-b border-stone-300 pb-0.5 text-sm font-medium text-stone-800 transition hover:border-stone-800 dark:border-zinc-600 dark:text-stone-300 dark:hover:border-stone-300"
+            >
+              Browse the archive
+            </Link>
+          </div>
+        </aside>
       </div>
     </Container>
   )
