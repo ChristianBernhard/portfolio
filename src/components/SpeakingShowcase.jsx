@@ -496,17 +496,28 @@ function AInleuchtendStory({ events }) {
         teams, so I founded AInleuchtend and have since given 100+ talks and
         workshops — from civic education in schools, libraries and senior
         communities to companies and executive rooms. Different audiences, same
-        purpose: enable people to form their own view of AI. More from{' '}
+        purpose: enable people to form their own view of AI.
+      </p>
+
+      <div className="mt-6 flex flex-col gap-4 rounded-2xl border border-stone-200/80 bg-stone-50/70 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 dark:border-white/10 dark:bg-white/[0.025]">
+        <div>
+          <p className="text-sm font-semibold text-stone-900 dark:text-stone-100">
+            AInleuchtend
+          </p>
+          <p className="mt-1 max-w-2xl text-sm leading-6 text-zinc-500 dark:text-zinc-400">
+            Keynotes and executive sessions for organisations navigating the
+            next decisions in AI.
+          </p>
+        </div>
         <Link
           href="https://www.ainleuchtend.de"
           target="_blank"
           rel="noopener noreferrer"
-          className="border-b border-stone-300 pb-0.5 font-medium text-stone-700 transition hover:border-stone-700 hover:text-stone-900 dark:border-zinc-700 dark:text-stone-300 dark:hover:border-stone-300 dark:hover:text-stone-100"
+          className="w-fit shrink-0 border-b border-stone-300 pb-0.5 text-sm font-semibold text-stone-700 transition hover:border-stone-700 hover:text-stone-900 dark:border-zinc-700 dark:text-stone-300 dark:hover:border-stone-300 dark:hover:text-stone-100"
         >
-          AInleuchtend
+          Explore AInleuchtend
         </Link>
-        .
-      </p>
+      </div>
 
       <LearningGallery />
 
