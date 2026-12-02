@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 import aiSchoolsImage from './ai-in-schools-workshop.jpg'
@@ -11,10 +12,12 @@ export const speakingEvent = {
     description: 'Die Hauptzielgruppe von AInleuchtend sind Firmen, CEOs & Politiker. Allerdings bin ich auch ein großer Befürworter des Konzepts: 𝐄𝐚𝐜𝐡 𝐨𝐧𝐞, 𝐓𝐞𝐚𝐜𝐡 𝐨𝐧𝐞. Deshalb war ich im Namen von AInleuchtend im Dezember letzten Jahres an zahlreichen Schulen in München.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/01-12-2023-schulen',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'In diesem interaktiven Kurs beleuchten wir verschiedene Aspekte der KI in Bezug auf ihre Chancen und Risiken. Dabei beantworten wir Fragen wie: Ist KI gut oder böse? Welche Auswirkungen hat KI auf meinen Job und die Arbeitswelt? Braucht KI Regulierung und was hat es mit dem EU AI Act auf sich? Welche Probleme und Gefahren gibt es? Welche Rolle spielt Open Source in der KI? Und was bringt die Zukunft der KI?',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/2025-01-15-vhs-münchen',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Wir starten mit einer fundierten theoretischen Einführung in Large Language Models und GenAI, gefolgt von der praktischen Anwendung. Verstehen Sie, wie ChatGPT hinter den Kulissen funktioniert, von Trainingsmethoden bis hin zur Multimodalität.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/06-25-2024-vhs-wuermthal',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

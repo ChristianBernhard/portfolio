@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 import wulffWorkshopImage from './christian-wulff-workshop.png'
@@ -11,10 +12,12 @@ export const speakingEvent = {
     description: 'Dieses Wochenende war ich bei meinem bisher interessantesten Kunden: Bundespräsident a.D. Christian Wulff 🇩🇪 An zwei Tagen haben wir auf der Grundlage meiner Vorträge einige Aspekte von KI diskutiert.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/01-12-2024-wulff',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Die vielschichtigen Perspektiven der Künstlichen Intelligenz werden ausführlich beleuchtet. Zunächst wiederholen wir das Wichtigste aus den Vorträgen F2802 und 03, um ein solides Verständnis von Künstlicher Intelligenz zu erlangen. Anschließend beleuchten wir verschiedene Aspekte der KI in Bezug auf ihre Chancen und Risiken.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/2025-01-21-vhs-wuermthal',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

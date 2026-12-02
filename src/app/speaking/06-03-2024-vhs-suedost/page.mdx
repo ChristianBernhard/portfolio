@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Inmitten der digitalen Revolution ist die Diskussion über klare Leitlinien für KI in vollem Gange. Tauchen Sie ein in die Facetten dieses zentralen Themas, erkunden Sie unterschiedliche Standpunkte und erfahren Sie, wie die Regulierung von KI unsere digitale Zukunft formen könnte.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/06-03-2024-vhs-suedost',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

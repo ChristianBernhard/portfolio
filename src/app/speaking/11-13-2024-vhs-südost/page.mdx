@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Unser Einsteigerkurs bietet klare Erklärungen zu maschinellem Lernen und Deep Learning. Tauchen Sie in die Grundlagen ein und gewinnen Sie ein umfassendes Verständnis für die fortschrittlichen Technologien der Künstlichen Intelligenz.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/11-13-2024-vhs-südost',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

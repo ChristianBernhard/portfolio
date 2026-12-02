@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {BulletPoint} from '@/components/BulletPoint';
 import {Button} from '@/components/Button'
@@ -11,10 +12,12 @@ export const speakingEvent = {
     description: 'Tauchen Sie in unserem Workshop ein in die Welt der KI-Tools für den alltäglichen Gebrauch. Praxisnah erfahren Sie, wie Künstliche Intelligenz individuell genutzt werden kann. Vom Einsatz einfacher Anwendungen bis hin zu smarten Tools zeigen wir Ihnen, wie KI Ihre persönlichen Projekte unterstützen kann.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/05-07-2024-vhs-suedost',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

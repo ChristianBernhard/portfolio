@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Unser neues Live-Webinar „ChatGPT, KI & Co. in der rechtlichen Betreuung? So geht’s – wie Künstliche Intelligenz Ihren Betreueralltag verbessern kann“ vermittelt Ihnen praxisnahes Wissen und praktische Fähigkeiten im Umgang mit Künstlicher Intelligenz.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/10-10-2024-beckakademie',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

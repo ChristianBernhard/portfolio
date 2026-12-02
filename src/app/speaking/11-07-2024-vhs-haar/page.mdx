@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Einer fundierten theoretischen Einführung folgt die praktische Anwendung. Sie erfahren, wie ChatGPT hinter den Kulissen funktioniert (von Trainingsmethoden bis hin zur Multimodalität) und dann, im praktischen Teil, erkunden Sie zahlreiche reale Anwendungen und weiteren KI-Tools für den Alltag und Beruf.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/11-07-2024-vhs-haar',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

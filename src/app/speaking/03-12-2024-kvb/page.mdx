@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 import kvbWorkshopImage from './kvb-ai-workshop.png'
@@ -11,10 +12,12 @@ export const speakingEvent = {
     description: 'Was kann KI, was kann sie nicht? 🤖 Das haben wir heute in einem Workshop für die IT-Abteilung der Kassenärztliche Vereinigung Bayerns diskutiert. Zusätzlich erhalten die knapp 160 anwesenden Teilnehmer Ihr persönliches Teilnahme Zertifikat🎓',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/03-12-2024-kvb',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

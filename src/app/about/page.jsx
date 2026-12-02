@@ -14,6 +14,7 @@ import {
   skills,
 } from '@/lib/experience'
 import heroImage from '@/images/photos/cancom-sales-conference-keynote-portrait.jpg'
+import { createPageMetadata } from '@/lib/seo'
 
 function MailIcon(props) {
   return (
@@ -56,11 +57,12 @@ function SocialLink({ className, href, children, icon: Icon }) {
   )
 }
 
-export const metadata = {
+export const metadata = createPageMetadata({
   title: 'About',
   description:
     'Christian Nicolussi (geb. Bernhard) — Team Leader AI at CANCOM, founder of AInleuchtend. An interactive portfolio of roles, projects and impact across enterprise AI.',
-}
+  path: '/about',
+})
 
 export default function About() {
   return (
@@ -265,7 +267,7 @@ export default function About() {
                 ChristianBernhard
               </SocialLink>
               <SocialLink
-                href="https://www.linkedin.com/in/christian-bernhard-597224199/"
+                href="https://www.linkedin.com/in/christian-nicolussi-597224199/"
                 icon={LinkedInIcon}
               >
                 Christian Nicolussi (geb. Bernhard)

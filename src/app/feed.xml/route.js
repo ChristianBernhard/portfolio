@@ -1,9 +1,10 @@
 import assert from 'assert'
 import * as cheerio from 'cheerio'
 import {Feed} from 'feed'
+import {SITE_URL} from '@/lib/seo'
 
 export async function GET(req) {
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+    const siteUrl = SITE_URL;
 
     let author = {
         name: 'Christian Nicolussi (geb. Bernhard)',

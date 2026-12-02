@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 import hpMedicalWorkshopImage from './hp-medical-ai-workshop.png'
@@ -11,10 +12,12 @@ export const speakingEvent = {
     description: 'KI Workshop-Tag bei der HP Medizintechnik GmbH🏥 In 2 Sessions gab ich heute den Geschäftsführern Sandro Schmalzl, Helmut Oschwald und Christoph Sing, sowie zahlreichen Mitarbeitern von HP Medizintechnik GmbH, HP Med Consulting GmbH und HP Labortechnik GmbH tiefe Einblicke in Themen der Künstlichen Intelligenz💡',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/03-05-2024-hp-medizintechnik',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

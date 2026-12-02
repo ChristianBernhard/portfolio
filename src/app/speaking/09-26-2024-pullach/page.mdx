@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Dieser 90-minütige Vortrag ist ideal für Einsteiger und vermittelt die Grundlagen und Mechanismen der KI.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/09-26-2024-pullach',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

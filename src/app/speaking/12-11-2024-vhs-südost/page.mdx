@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Text-basierte KI-Modelle wie ChatGPT waren nur der Anfang.Die zusätzliche Fähigkeit, Bilder und Videos zu verarbeiten ist der große Schritt Richtung KI Revolution.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/12-11-2024-vhs-südost',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

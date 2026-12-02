@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Entdecken Sie die faszinierende Welt der Künstlichen Intelligenz und der Hardware, die sie möglich macht. In diesem Kurs beleuchten wir, warum der rasante Fortschritt im Bereich der KI die Nachfrage nach spezialisierter Hardware, wie GPUs und NPUs, explodieren lässt.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/09-25-2024-mvhs',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

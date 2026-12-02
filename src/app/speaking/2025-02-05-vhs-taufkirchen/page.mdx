@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Tauchen Sie ein in die Welt des Cloud Computing und der Hardware-AI-Beschleuniger mit unserem neuen Kurs an der VHS Taufkirchen. Entdecken Sie, wie die Cloud und modernste Hardware die Art und Weise, wie wir Daten speichern, teilen und verarbeiten, revolutioniert haben – von den Grundlagen der Servertechnologie bis hin zu den neuesten Entwicklungen in der KI-Beschleunigung.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/2025-02-05-vhs-taufkirchen',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

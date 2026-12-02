@@ -5,6 +5,7 @@ import logoDeepLearningAI from '@/images/logos/deeplearningai.png' // Will be re
 import logoCoursera from '@/images/logos/coursera.png' // Will be replaced with actual logos
 import logoUdemy from '@/images/logos/udemy.png' // Will be replaced with actual logos
 import logoNvidia from '@/images/logos/nvidia.jpg'
+import { createPageMetadata } from '@/lib/seo'
 
 const certificates = [
   {
@@ -185,10 +186,11 @@ function LinkIcon(props) {
     )
 }
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: 'Certificates',
     description: 'Professional certifications and courses that showcase my continuous learning journey.',
-}
+    path: '/certificates',
+})
 
 export default function Certificates() {
     return (

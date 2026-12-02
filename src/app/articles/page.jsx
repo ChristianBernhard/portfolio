@@ -5,6 +5,7 @@ import { formatDate } from '@/lib/formatDate'
 import { Container } from '@/components/Container'
 import Link from 'next/link'
 import Image from 'next/image'
+import { createPageMetadata } from '@/lib/seo'
 
 function ChevronRightIcon(props) {
   return (
@@ -104,11 +105,12 @@ function SectionHeading({ title, subtitle, withTopBorder = true }) {
   )
 }
 
-export const metadata = {
+export const metadata = createPageMetadata({
   title: 'Articles',
   description:
     'Technical articles, publications, and media features showcasing my work in AI and software engineering.',
-}
+  path: '/articles',
+})
 
 export default async function ArticlesIndex() {
   let articles = await getAllArticles()

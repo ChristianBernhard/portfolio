@@ -209,7 +209,7 @@ export default function Home() {
                 icon={GitHubIcon}
               />
               <SocialLink
-                href="https://www.linkedin.com/in/christian-bernhard-597224199/"
+                href="https://www.linkedin.com/in/christian-nicolussi-597224199/"
                 aria-label="Follow on LinkedIn"
                 icon={LinkedInIcon}
               />

@@ -1,12 +1,13 @@
 import Link from 'next/link'
 
 import { Container } from '@/components/Container'
+import { createPageMetadata } from '@/lib/seo'
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: 'Impressum',
-    description: 'Legal notice and contact information for christian-bernhard.com.',
-    robots: { index: true, follow: true },
-}
+    description: 'Legal notice and contact information for christian-nicolussi.com.',
+    path: '/impressum',
+})
 
 export default function Impressum() {
     return (

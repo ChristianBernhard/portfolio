@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -12,10 +13,12 @@ export const speakingEvent = {
     description: 'Bei Kaffee und Kuchen erhalten die Senioren aus Krailling eine 60 minütige Einführung in das Thema Künstliche Intelligenz.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/07-02-2024-senioren',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

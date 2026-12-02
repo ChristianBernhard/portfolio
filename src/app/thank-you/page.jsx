@@ -1,9 +1,12 @@
 import { SimpleLayout } from '@/components/SimpleLayout'
+import { createPageMetadata } from '@/lib/seo'
 
-export const metadata = {
+export const metadata = createPageMetadata({
   title: 'You’re subscribed',
   description: 'Thanks for subscribing to my newsletter.',
-}
+  path: '/thank-you',
+  noIndex: true,
+})
 
 export default function ThankYou() {
   return (

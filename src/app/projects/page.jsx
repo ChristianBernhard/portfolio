@@ -8,6 +8,7 @@ import logoCancom from '@/images/logos/cancom.png'
 import logoAInleuchtend from '@/images/logos/ainleuchtend.png'
 import {Card} from "@/components/Card";
 import Image from 'next/image';
+import {createPageMetadata} from '@/lib/seo'
 
 const projects = [
     {
@@ -75,10 +76,11 @@ function LinkIcon(props) {
     )
 }
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: 'Projects',
     description: 'Things I’ve made trying to put my dent in the universe.',
-}
+    path: '/projects',
+})
 
 export default function Projects() {
     return (

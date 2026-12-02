@@ -1,5 +1,6 @@
 import { Section } from '@/components/Section';
 import { SimpleLayout } from '@/components/SimpleLayout';
+import { createPageMetadata } from '@/lib/seo';
 
 
 const quotes = [
@@ -103,10 +104,11 @@ function Quote({ author, recipient, children }) {
 }
 
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: 'Quotes I Live By',
     description: 'A collection of quotes that resonate with me.',
-};
+    path: '/quotes',
+});
 
 export default function Quotes() {
     const quoteCount = quotes.length; // Assuming 'quotes' is the array of quote objects

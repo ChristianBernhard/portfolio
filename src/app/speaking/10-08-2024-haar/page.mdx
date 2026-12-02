@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Dieser Vortrag ist ideal für Einsteiger:innen und vermittelt die Grundlagen bzw. Mechanismen der KI. Dozent gibt Ihnen einen tiefgreifenden Einblick in die Algorithmen hinter der Künstlichen Intelligenz, blendet dabei aber gleichzeitig die Universitätsmathematik aus.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/10-08-2024-haar',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

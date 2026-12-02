@@ -1,11 +1,13 @@
 import { SpeakingShowcase } from '@/components/SpeakingShowcase'
 import { getAllSpeakings } from '@/lib/speakings'
+import { createPageMetadata } from '@/lib/seo'
 
-export const metadata = {
+export const metadata = createPageMetadata({
   title: 'Speaking',
   description:
     'Keynotes, conference talks, executive workshops and more than 100 public AI education sessions by Christian Nicolussi.',
-}
+  path: '/speaking',
+})
 
 function dateLabel(date) {
   return new Intl.DateTimeFormat('en-GB', {

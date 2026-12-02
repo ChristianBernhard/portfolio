@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'In diesem interaktiven Kurs werden die vielfältigen Aspekte der Künstlichen Intelligenz (KI) detailliert behandelt. Der Kurs beginnt mit einem kurzen Recap der Grundlagen, die in den vorherigen Kursen "Wie funktioniert Künstliche Intelligenz?" und "KI in der Anwendung am Beispiel von ChatGPT" vermittelt wurden.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/2025-01-14-vhs-taufkirchen',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

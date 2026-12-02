@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Wir starten mit einer fundierten theoretischen Einführung in Large Language Models und GenAI, gefolgt von der praktischen Anwendung.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/09-04-2024-mvhs',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

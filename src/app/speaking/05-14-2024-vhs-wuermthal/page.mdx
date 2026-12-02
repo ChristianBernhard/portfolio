@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Christian Nicolussi (geb. Bernhard) gibt einen tiefgreifenden Einblick in die Grundlagen und Algorithmen hinter der Künstlichen Intelligenz und vermittelt ein umfassendes Verständnisses für die Technologie, die unsere Zukunft formt.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/05-14-2024-vhs-wuermthal',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

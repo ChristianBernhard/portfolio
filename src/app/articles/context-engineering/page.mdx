@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {ArticleLayout} from '@/components/ArticleLayout'
 
 export const article = {
@@ -9,10 +10,12 @@ export const article = {
         'Understanding why context engineering is crucial for LLM agents - giving models only what they really need for better performance and lower costs.',
 }
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: article.title,
     description: article.description,
-}
+    path: '/articles/context-engineering',
+    type: 'article',
+})
 
 export default (props) => <ArticleLayout article={article} {...props} />
 
@@ -44,7 +47,7 @@ Correct context is all you need.
 ### Resources and Further Reading
 
 - [Original LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7351345962390274049)
-- Connect with me on [LinkedIn](https://www.linkedin.com/in/christian-bernhard-597224199/) for more AI engineering discussions
+- Connect with me on [LinkedIn](https://www.linkedin.com/in/christian-nicolussi-597224199/) for more AI engineering discussions
 
 ---
 

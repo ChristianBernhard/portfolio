@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {SpeakingLayout} from '@/components/SpeakingLayout';
 import {Button} from '@/components/Button'
 
@@ -10,10 +11,12 @@ export const speakingEvent = {
     description: 'Tauchen Sie ein in die faszinierende Welt der Künstlichen Intelligenz und der Hardware, die sie möglich macht. Es wird vermittelt, worum es sich bei den Prozessorentypen GPUs (Graphics Processing Unit) und NPUs (Neural Processing Unit) handelt und warum der rasante Fortschritt im Bereich der KI die Nachfrage nach spezialisierter Hardware explodieren lässt.',
 };
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: speakingEvent.title,
     description: speakingEvent.description,
-};
+    path: '/speaking/12-10-2024-vhs-haar',
+    type: 'article',
+})
 
 export default function SpeakingEventDetail(props) {
     return (

@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo'
 import {ArticleLayout} from '@/components/ArticleLayout'
 import llama_architecture from './llama-architecture.png'
 
@@ -10,10 +11,12 @@ export const article = {
         'This project aims to demystify the inner workings of modern Large Language Models (LLMs) by implementing Llama2 from scratch.',
 }
 
-export const metadata = {
+export const metadata = createPageMetadata({
     title: article.title,
     description: article.description,
-}
+    path: '/articles/llama-from-scratch',
+    type: 'article',
+})
 
 export default (props) => <ArticleLayout article={article} {...props} />
 
