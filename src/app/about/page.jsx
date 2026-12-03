@@ -78,23 +78,16 @@ export default function About() {
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 dark:text-stone-300">
             I&apos;m a computer scientist from Munich with 5+ years in AI. My
-            career has moved from building software as a hands-on individual
-            contributor to shaping products, teams and the technical decisions
-            behind them.
-          </p>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
+            work spans hands-on engineering as an individual contributor,
+            product development and engineering leadership, with a focus on
+            making advanced AI systems useful in real enterprise environments.
             At CANCOM, I helped build a new AI business from its earliest
-            customer systems into a scaled portfolio and engineering team. My
-            focus ranges from low-latency voice and voice UX to VLM and RAG,
-            agentic systems, custom integrations and cloud-to-on-prem
-            inference.
-          </p>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
-            Through AInleuchtend, the company I founded, I have also delivered
-            100+ keynotes, workshops and talks. That speaking experience
-            sharpened how I translate technical depth for executive, technical
-            and public audiences. The timeline below shows the products,
-            systems and teams behind both sides of my work.
+            customer systems into a scaled portfolio and team across low-latency
+            voice and multimodal UX, VLM and RAG, agentic systems, custom
+            integrations and cloud-to-on-prem inference. I also founded
+            AInleuchtend and delivered 100+ keynotes, workshops and talks —
+            experience that sharpened how I translate technical depth into clear
+            product, team and executive decisions.
           </p>
         </div>
 

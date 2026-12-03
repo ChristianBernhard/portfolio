@@ -179,30 +179,22 @@ export default function Home() {
             <h1 className="text-balance font-display text-[2.65rem] font-normal leading-[1.08] tracking-tight text-stone-900 sm:text-5xl sm:leading-[1.06] dark:text-stone-100">
               Hi, I&apos;m Christian 👋
             </h1>
-            <p className="mt-5 text-balance text-lg font-medium leading-relaxed text-stone-700 dark:text-stone-300">
-              I&apos;m a computer scientist from Munich with 5+ years in AI. I
-              build and lead teams that turn cutting-edge technology into
-              products people can actually use.
-            </p>
-            <p className="mt-5 text-base leading-relaxed text-stone-600 dark:text-stone-400">
-              My work spans low-latency voice and multimodal systems, agentic
-              workflows, VLM and RAG products, and cloud-to-on-prem inference —
-              combining the depth of a hands-on individual contributor with
-              product, team and executive leadership.
-            </p>
-            <p className="mt-5 text-base leading-relaxed text-stone-600 dark:text-stone-400">
-              At CANCOM, I helped grow a new AI business from its first customer
-              systems to a scaled portfolio and engineering team. Alongside
-              that, I founded AInleuchtend and delivered 100+ keynotes,
-              workshops and talks. My{' '}
+            <p className="mt-5 text-balance text-lg leading-relaxed text-stone-700 dark:text-stone-300">
+              I&apos;m a computer scientist from Munich with 5+ years in AI.
+              From hands-on work as an individual contributor to leading
+              enterprise AI products and engineering teams, I focus on turning
+              voice, multimodal and agentic systems into products people can
+              actually use. At CANCOM, I helped grow a new AI business from its
+              first customer systems into a scaled portfolio and team; through
+              AInleuchtend, I also delivered 100+ keynotes, workshops and talks.
+              My{' '}
               <Link
                 href="/about"
                 className="font-medium text-stone-800 underline decoration-stone-300 underline-offset-4 transition hover:decoration-stone-600 dark:text-stone-200 dark:decoration-stone-600 dark:hover:decoration-stone-300"
               >
                 about page
               </Link>{' '}
-              breaks down the systems, teams and 0→1 products behind both
-              paths.
+              breaks down the systems, teams and 0→1 products behind that work.
             </p>
             <div className="mt-7 flex items-center gap-6">
               <SocialLink
