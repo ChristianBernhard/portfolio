@@ -81,9 +81,8 @@ export const experience = [
       {
         id: 'mandate',
         label: 'Role & Mandate',
-        title:
-          'From hands-on engineer to leader of 10+ Forward Deployed Engineers',
-        body: 'I joined CANCOM as the first dedicated AI engineer in a new business unit and started hands-on as a Forward Deployed Engineer: discovering customer problems, building the first systems and carrying them toward production. I later took leadership for 10+ Forward Deployed Engineers and helped scale the unit’s portfolio, customer journey and delivery model. Across 20+ DACH engagements, the mandate grew from individual contribution into team and product leadership — spanning low-latency voice, VLM and RAG products, agentic workflows, sovereign inference and C-level technology decisions.',
+        title: 'Building an AI business from first systems to scaled delivery',
+        body: 'I joined CANCOM as the first dedicated AI engineer in a new business unit and started hands-on as a Forward Deployed Engineer — from discovering customer problems to building the first production systems. I later took leadership for a team of 10+ Forward Deployed Engineers and helped scale the AI customer journey, portfolio and delivery model. The mandate spans 0→1 products and customer delivery — from voice and VLM/RAG products to agentic systems and sovereign inference — as well as team development and C-level technology decisions.',
         exploreCta: {
           text: 'The following chapters walk through the concrete projects and artefacts.',
           label: 'Explore',
@@ -727,8 +726,8 @@ export const skills = [
 ]
 
 export const heroKpis = [
-  { value: '5+', label: 'Years in software & AI' },
-  { value: '10+', label: 'Forward Deployed Engineers led' },
+  { value: '5+', label: 'Years in AI & software engineering' },
+  { value: '20+', label: 'AI certifications' },
   { value: '0→1', label: 'AI products, platforms & portfolios' },
   { value: 'M.Sc.', label: 'Computer Science, LMU Munich' },
 ]

@@ -6,7 +6,7 @@ export const SITE_TITLE =
   'Christian Nicolussi — AI Engineering Leader · Voice, Agents & Enterprise AI'
 
 export const SITE_DESCRIPTION =
-  'Hands-on AI engineering leader building teams and production systems across voice AI, agentic workflows, multimodal products and enterprise infrastructure.'
+  'Computer scientist and AI engineering leader from Munich with 5+ years across voice AI, agentic systems, enterprise delivery and keynote speaking.'
 
 export function absoluteUrl(path = '/') {
   return new URL(path, SITE_URL).toString()

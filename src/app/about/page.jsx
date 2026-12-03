@@ -60,7 +60,7 @@ function SocialLink({ className, href, children, icon: Icon }) {
 export const metadata = createPageMetadata({
   title: 'About',
   description:
-    'Christian Nicolussi (geb. Bernhard) — hands-on AI engineering leader across voice AI, agentic systems, multimodal products and enterprise delivery.',
+    'Christian Nicolussi (geb. Bernhard) — computer scientist from Munich with 5+ years in AI across enterprise engineering, leadership and keynote speaking.',
   path: '/about',
 })
 
@@ -77,19 +77,23 @@ export default function About() {
             I&apos;m Christian Nicolussi (geb. Bernhard) from Munich.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 dark:text-stone-300">
-            I&apos;m a hands-on AI engineering leader who came up through
-            software engineering and individual-contributor work, moved into
-            forward deployment, and then built and led a team of 10+ Forward
-            Deployed Engineers at CANCOM.
+            I&apos;m a computer scientist from Munich with 5+ years in AI. My
+            career has moved from building software hands-on to shaping
+            products, teams and the technical decisions behind them.
           </p>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
-            My work spans low-latency voice AI and voice UX, vision-language
-            and agentic systems, RAG, and cloud-to-on-prem inference. I move
-            between prototypes, production architecture, custom tools and
-            enterprise integrations, while translating decisions around cost,
-            latency, sovereignty and hardware into a direction both engineers
-            and executives can act on. The timeline below shows the products,
-            systems and teams behind that progression.
+            At CANCOM, I helped build a new AI business from its earliest
+            customer systems into a scaled portfolio and engineering team. My
+            focus ranges from low-latency voice and voice UX to VLM and RAG,
+            agentic systems, custom integrations and cloud-to-on-prem
+            inference.
+          </p>
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
+            Through AInleuchtend, the company I founded, I have also delivered
+            100+ keynotes, workshops and talks. That speaking experience
+            sharpened how I translate technical depth for executive, technical
+            and public audiences. The timeline below shows the products,
+            systems and teams behind both sides of my work.
           </p>
         </div>
 

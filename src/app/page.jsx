@@ -180,28 +180,29 @@ export default function Home() {
               Hi, I&apos;m Christian 👋
             </h1>
             <p className="mt-5 text-balance text-lg font-medium leading-relaxed text-stone-700 dark:text-stone-300">
-              I build and lead teams that turn cutting-edge AI into products
-              people can actually use.
+              I&apos;m a computer scientist from Munich with 5+ years in AI. I
+              build and lead teams that turn cutting-edge technology into
+              products people can actually use.
             </p>
             <p className="mt-5 text-base leading-relaxed text-stone-600 dark:text-stone-400">
-              I started as a hands-on software engineer and individual
-              contributor, moved into forward-deployed AI, and went on to lead
-              10+ Forward Deployed Engineers. My work spans low-latency voice
-              and multimodal systems, agentic workflows, VLM and RAG products,
-              and cloud-to-on-prem inference.
+              My work spans low-latency voice and multimodal systems, agentic
+              workflows, VLM and RAG products, and cloud-to-on-prem inference —
+              combining hands-on engineering with product, team and executive
+              leadership.
             </p>
             <p className="mt-5 text-base leading-relaxed text-stone-600 dark:text-stone-400">
-              My{' '}
+              At CANCOM, I helped grow a new AI business from its first customer
+              systems to a scaled portfolio and engineering team. Alongside
+              that, I founded AInleuchtend and delivered 100+ keynotes,
+              workshops and talks. My{' '}
               <Link
                 href="/about"
                 className="font-medium text-stone-800 underline decoration-stone-300 underline-offset-4 transition hover:decoration-stone-600 dark:text-stone-200 dark:decoration-stone-600 dark:hover:decoration-stone-300"
               >
                 about page
               </Link>{' '}
-              breaks down the systems, teams and 0→1 products behind that path
-              — from shipping software myself to shaping enterprise AI
-              portfolios and translating technical trade-offs into executive
-              decisions.
+              breaks down the systems, teams and 0→1 products behind both
+              paths.
             </p>
             <div className="mt-7 flex items-center gap-6">
               <SocialLink
