@@ -3,10 +3,10 @@ export const SITE_URL = 'https://www.christian-nicolussi.com'
 export const SITE_NAME = 'Christian Nicolussi'
 
 export const SITE_TITLE =
-  'Christian Nicolussi (geb. Bernhard) — Team Leader AI at CANCOM, founder of AInleuchtend.'
+  'Christian Nicolussi — AI Engineering Leader · Voice, Agents & Enterprise AI'
 
 export const SITE_DESCRIPTION =
-  'Team Leader AI at CANCOM. Enterprise LLMs, RAG, and agentic systems. Founder of AInleuchtend. Based in Munich.'
+  'Hands-on AI engineering leader building teams and production systems across voice AI, agentic workflows, multimodal products and enterprise infrastructure.'
 
 export function absoluteUrl(path = '/') {
   return new URL(path, SITE_URL).toString()
@@ -54,7 +54,7 @@ export const personJsonLd = {
   name: 'Christian Nicolussi',
   alternateName: ['Christian Bernhard', 'Christian Nicolussi (geb. Bernhard)'],
   url: SITE_URL,
-  jobTitle: 'Team Leader AI',
+  jobTitle: 'AI Engineering Leader',
   worksFor: {
     '@type': 'Organization',
     name: 'CANCOM',
@@ -71,7 +71,10 @@ export const personJsonLd = {
   ],
   knowsAbout: [
     'Artificial Intelligence',
+    'Voice AI',
+    'Realtime AI',
     'Agentic AI',
+    'Vision-Language Models',
     'Large Language Models',
     'Retrieval-Augmented Generation',
     'Enterprise AI',

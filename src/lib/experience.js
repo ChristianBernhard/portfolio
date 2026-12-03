@@ -73,14 +73,17 @@ export const experience = [
       tech('Azure OpenAI Realtime'),
       tech('LangGraph'),
       tech('LiveKit'),
+      tech('Realtime & full-duplex voice'),
+      tech('Voice UX & latency'),
       tech('watsonx Orchestrate'),
     ],
     tabs: [
       {
         id: 'mandate',
         label: 'Role & Mandate',
-        title: 'From first AI hire to Team Leader in a year',
-        body: 'First AI hire of a brand-new business unit — started as Forward Deployed Engineer, promoted to Team Leader to scale the whole thing. I joined CANCOM as the first dedicated AI employee with a mandate to help build the new Digital Solutions & AI Business Unit from scratch: designing the AI customer journey, the portfolio and the operating model alongside leadership. Started fully operational and engineering-heavy, then promoted to Team Leader to scale the team, projects and revenue — 20+ AI workshops delivered DACH-wide with C-level audiences, a team of 5+ Forward Deployed Engineers, and a growing on-prem AI portfolio on the NVIDIA stack.',
+        title:
+          'From hands-on engineer to leader of 10+ Forward Deployed Engineers',
+        body: 'I joined CANCOM as the first dedicated AI engineer in a new business unit and started hands-on as a Forward Deployed Engineer: discovering customer problems, building the first systems and carrying them toward production. I later took leadership for 10+ Forward Deployed Engineers and helped scale the unit’s portfolio, customer journey and delivery model. Across 20+ DACH engagements, the mandate grew from individual contribution into team and product leadership — spanning low-latency voice, VLM and RAG products, agentic workflows, sovereign inference and C-level technology decisions.',
         exploreCta: {
           text: 'The following chapters walk through the concrete projects and artefacts.',
           label: 'Explore',
@@ -383,7 +386,7 @@ export const experience = [
         label: 'Digital Voice Agent',
         title:
           'Built a productised voice-first AI assistant — from scratch to live deployment',
-        body: 'A CANCOM product I self-initiated by creating a first running demo and then designed and built together with my team. The Digital Voice Agent (DVA) is a voice-first AI assistant built among others on LiveKit and Azure OpenAI Realtime for physical touchpoints. Use cases range from reception, lobby, clinic, campus and trade show. Visitors talk to it naturally; it answers in multiple languages, uses the customer\u2019s knowledge, and takes real actions instead of just chatting.',
+        body: 'I initiated the product with a first working prototype, then led its design and productisation with my team. The engineering challenge went far beyond speech in and text out: we compared cascaded STT–LLM–TTS pipelines, realtime speech-to-speech models and full-duplex approaches; evaluated providers around latency, interruption handling and response quality; connected enterprise knowledge, tools and custom integrations; and tested digital-avatar front ends. The result is a multilingual assistant for physical touchpoints that can understand context and take real actions across reception, clinic, campus and trade-show scenarios.',
         links: [
           {
             label: 'More details ↗',
@@ -669,7 +672,9 @@ export const skills = [
       tech('RAG & knowledge systems'),
       tech('Multimodal / VLM'),
       tech('Multi-agent workflows'),
-      tech('Realtime voice (LiveKit · Realtime & STT/LLM/TTS pipeline)'),
+      tech('Realtime & full-duplex voice'),
+      tech('Cascaded STT · LLM · TTS pipelines'),
+      tech('Voice UX · latency · interruption handling'),
       tech('Demos, PoCs & product delivery'),
       tech('Next.js · React · FastAPI'),
     ],
@@ -723,9 +728,9 @@ export const skills = [
 
 export const heroKpis = [
   { value: '5+', label: 'Years in software & AI' },
-  { value: '100+', label: 'Workshops, talks & trainings delivered' },
+  { value: '10+', label: 'Forward Deployed Engineers led' },
+  { value: '0→1', label: 'AI products, platforms & portfolios' },
   { value: 'M.Sc.', label: 'Computer Science, LMU Munich' },
-  { value: '20+', label: 'AI certifications' },
 ]
 
 export const education = [

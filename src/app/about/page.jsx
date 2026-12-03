@@ -60,7 +60,7 @@ function SocialLink({ className, href, children, icon: Icon }) {
 export const metadata = createPageMetadata({
   title: 'About',
   description:
-    'Christian Nicolussi (geb. Bernhard) — Team Leader AI at CANCOM, founder of AInleuchtend. An interactive portfolio of roles, projects and impact across enterprise AI.',
+    'Christian Nicolussi (geb. Bernhard) — hands-on AI engineering leader across voice AI, agentic systems, multimodal products and enterprise delivery.',
   path: '/about',
 })
 
@@ -77,18 +77,19 @@ export default function About() {
             I&apos;m Christian Nicolussi (geb. Bernhard) from Munich.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 dark:text-stone-300">
-            I lead the AI team at CANCOM. My work sits at the intersection of
-            GenAI engineering, hardware-aware system design and translating all
-            of that into language a board actually understands.
+            I&apos;m a hands-on AI engineering leader who came up through
+            software engineering and individual-contributor work, moved into
+            forward deployment, and then built and led a team of 10+ Forward
+            Deployed Engineers at CANCOM.
           </p>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
-            Most of my days look like one of three things: designing and
-            shipping production-grade LLM, RAG and agentic systems across cloud
-            and on-prem; advising C-level stakeholders on cost-optimised,
-            sovereign AI strategies; or running workshops that move teams from
-            &ldquo;we should do something with AI&rdquo; to a working PoC. The
-            timeline below turns each station of my career into its own case
-            study.
+            My work spans low-latency voice AI and voice UX, vision-language
+            and agentic systems, RAG, and cloud-to-on-prem inference. I move
+            between prototypes, production architecture, custom tools and
+            enterprise integrations, while translating decisions around cost,
+            latency, sovereignty and hardware into a direction both engineers
+            and executives can act on. The timeline below shows the products,
+            systems and teams behind that progression.
           </p>
         </div>
 
@@ -100,6 +101,7 @@ export default function About() {
               fill
               sizes="(min-width: 1024px) 18rem, 16rem"
               className="object-cover object-[55%_center]"
+              quality={95}
               priority
             />
           </div>

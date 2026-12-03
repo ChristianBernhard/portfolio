@@ -54,7 +54,7 @@ export default function OpenGraphImage() {
               color: '#d6d3d1',
             }}
           >
-            Team Leader AI at CANCOM · Founder of AInleuchtend
+            AI Engineering Leader · Voice, Agents & Enterprise AI
           </div>
         </div>
         <div

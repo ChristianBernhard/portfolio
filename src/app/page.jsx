@@ -180,15 +180,15 @@ export default function Home() {
               Hi, I&apos;m Christian 👋
             </h1>
             <p className="mt-5 text-balance text-lg font-medium leading-relaxed text-stone-700 dark:text-stone-300">
-              I lead AI at CANCOM and run AInleuchtend—consulting, custom AI
-              software, and training—from Munich.
+              I build and lead teams that turn cutting-edge AI into products
+              people can actually use.
             </p>
             <p className="mt-5 text-base leading-relaxed text-stone-600 dark:text-stone-400">
-              Computer scientist and entrepreneur with 5+ years in software
-              engineering and AI. I design and ship production-grade LLM, RAG
-              and agentic systems across cloud and on-prem, advise C-level
-              stakeholders on sovereign, hardware-aware AI strategies, and run
-              workshops that turn vague ambition into a working PoC.
+              I started as a hands-on software engineer and individual
+              contributor, moved into forward-deployed AI, and went on to lead
+              10+ Forward Deployed Engineers. My work spans low-latency voice
+              and multimodal systems, agentic workflows, VLM and RAG products,
+              and cloud-to-on-prem inference.
             </p>
             <p className="mt-5 text-base leading-relaxed text-stone-600 dark:text-stone-400">
               My{' '}
@@ -198,9 +198,10 @@ export default function Home() {
               >
                 about page
               </Link>{' '}
-              turns each chapter of my career—from researching RAG fine-tuning
-              at BMW to leading the AI team at CANCOM—into a hands-on case study
-              with the work, the artefacts and the impact behind it.
+              breaks down the systems, teams and 0→1 products behind that path
+              — from shipping software myself to shaping enterprise AI
+              portfolios and translating technical trade-offs into executive
+              decisions.
             </p>
             <div className="mt-7 flex items-center gap-6">
               <SocialLink
