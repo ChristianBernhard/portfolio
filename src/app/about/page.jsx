@@ -78,8 +78,9 @@ export default function About() {
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 dark:text-stone-300">
             I&apos;m a computer scientist from Munich with 5+ years in AI. My
-            career has moved from building software hands-on to shaping
-            products, teams and the technical decisions behind them.
+            career has moved from building software as a hands-on individual
+            contributor to shaping products, teams and the technical decisions
+            behind them.
           </p>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
             At CANCOM, I helped build a new AI business from its earliest

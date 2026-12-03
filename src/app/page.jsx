@@ -187,8 +187,8 @@ export default function Home() {
             <p className="mt-5 text-base leading-relaxed text-stone-600 dark:text-stone-400">
               My work spans low-latency voice and multimodal systems, agentic
               workflows, VLM and RAG products, and cloud-to-on-prem inference —
-              combining hands-on engineering with product, team and executive
-              leadership.
+              combining the depth of a hands-on individual contributor with
+              product, team and executive leadership.
             </p>
             <p className="mt-5 text-base leading-relaxed text-stone-600 dark:text-stone-400">
               At CANCOM, I helped grow a new AI business from its first customer
