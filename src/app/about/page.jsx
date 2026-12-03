@@ -103,9 +103,9 @@ export default function About() {
               src={heroImage}
               alt="Christian Nicolussi (geb. Bernhard) on stage"
               fill
-              sizes="(min-width: 1024px) 18rem, 16rem"
+              sizes="(min-width: 1024px) 36rem, 32rem"
               className="object-cover object-[55%_center]"
-              quality={95}
+              quality={100}
               priority
             />
           </div>
